@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"super_ore_block:super_ore_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"exclusive_weapons:super_diamond_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:diamond_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"super_ore_block:super_diamond_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:netherite_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"super_ore_block:super_netherite_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"exclusive_weapons:super_diamond_sword","components":{"minecraft:attribute_modifiers":{"modifiers":[{"type":"minecraft:generic.attack_damage","id":"exclusive_weapons:super_diamond_sword_damage","amount":13.0,"operation":"add_value","slot":"mainhand"},{"type":"minecraft:generic.attack_speed","id":"exclusive_weapons:super_diamond_sword_speed","amount":-2.4,"operation":"add_value","slot":"mainhand"}]}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:wooden_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

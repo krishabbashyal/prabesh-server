@@ -1,0 +1,60 @@
+# Don't change this! Version used to track needed updates.
+version = 2
+
+[disabler]
+disabledEnchantmentsV2 = [  ]
+disabledEnchantments = [  ]
+
+[maxLevel]
+maxLevels = [
+    [ "minecraft:fortune", 5 ],
+    [ "minecraft:looting", 5 ],
+    [ "minecraft:efficiency", 7 ],
+    [ "minecraft:sharpness", 7 ],
+    [ "minecraft:smite", 7 ],
+    [ "minecraft:bane_of_arthropods", 7 ],
+    [ "minecraft:protection", 7 ],
+    [ "minecraft:fire_protection", 5 ],
+    [ "minecraft:blast_protection", 5 ],
+    [ "minecraft:projectile_protection", 5 ],
+    [ "minecraft:feather_falling", 5 ],
+    [ "minecraft:unbreaking", 5 ],
+    [ "minecraft:power", 7 ],
+    [ "minecraft:punch", 3 ],
+    [ "minecraft:respiration", 4 ],
+    [ "minecraft:depth_strider", 4 ],
+    [ "minecraft:thorns", 4 ],
+    [ "minecraft:luck_of_the_sea", 5 ],
+    [ "minecraft:lure", 5 ],
+    [ "minecraft:impaling", 7 ],
+    [ "minecraft:loyalty", 4 ],
+    [ "minecraft:riptide", 4 ],
+    [ "minecraft:knockback", 3 ],
+    [ "minecraft:fire_aspect", 3 ]
+]
+globalMaxLevel = 0
+limitObtainableEnchantmentLevel = false
+obtainableEnchantmentLevels = [  ]
+
+[trades]
+limitBookTradeLevel = false
+bookTradeLevelLimit = 5
+modifyEnchantedBookTradeUses = false
+maxEnchantedBookTradeUses = 12
+modifyEnchantedItemTradeUses = false
+maxEnchantedItemTradeUses = 3
+enchantedBookTradeRestockEnabled = true
+enchantedItemTradeRestockEnabled = true
+
+[enchantingTable]
+enchantingTableEnabled = true
+modifyMaxTablePower = false
+maxTablePower = 15
+modifyLapisCost = false
+lapisCostFormula = "i+1"
+modifyXpCost = false
+xpCostFormula = "i+1"
+
+[loot]
+modifyEnchantWithLevelsMaxPower = false
+enchantWithLevelsMaxPower = 50

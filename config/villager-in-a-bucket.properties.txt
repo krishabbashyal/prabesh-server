@@ -1,0 +1,5 @@
+#Config for Villager In A Bucket
+#'enable-zombie-villager' should the ability to pick up Zombie Villagers in buckets be enabled. Default true
+#
+#Mon Aug 24 20:08:39 CDT 2026
+enable-zombie-villager=true
